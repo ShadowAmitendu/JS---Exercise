@@ -1,0 +1,5 @@
+// Question: 3. Given an array of numbers[1, 2, 3, 4, 5], use the reduce() method to calculate the factorial of all numbers in the array.
+
+const nums = [1, 2, 3, 4, 5];
+const factorial = nums.reduce((acc, val) => acc * val, 1);
+console.log(factorial); // 120
