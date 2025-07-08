@@ -10,4 +10,4 @@ function sayGoodbye() {
 	console.log("Goodbye!");
 }
 
-greet("Alice", sayGoodbye);
+greet("Parag", sayGoodbye);
