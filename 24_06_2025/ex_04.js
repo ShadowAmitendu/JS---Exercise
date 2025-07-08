@@ -1,5 +1,5 @@
 // QUESTION: 4. What is the purpose of the async/await syntax in JavaScript?
-// SOLUTION:
+// SOLUTION: Pause its execution and wait for a Promise to resolve before continuing.
 
 async function fetchData() {
 	try {
