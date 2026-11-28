@@ -1,4 +1,6 @@
 // 2. Write a JavaScript function to find the maximum sum of a subarray within an array.
+// Uses Kadane's algorithm in O(n) time and O(1) space.
+// Note: Assumes a non-empty array (returns undefined if arr is empty).
 
 function maxSubarraySum(arr) {
 	let maxSum = arr[0],
